@@ -1,0 +1,4 @@
+pycache/
+nltk_data/
+.DS_Store
+*.pyc
